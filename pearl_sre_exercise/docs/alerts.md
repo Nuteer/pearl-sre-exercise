@@ -1,0 +1,1 @@
+Example alert definitions for error rate, latency and service health.
